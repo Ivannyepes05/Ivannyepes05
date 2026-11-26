@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b1f"/>
+      <stop offset="1" stop-color="#0c1d45"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5fd0ff"/>
+      <stop offset="1" stop-color="#2f6bff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2f8bff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#2f8bff" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .f{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .float{animation:float 4s ease-in-out infinite}
+      .cursor{animation:blink 1s steps(1) infinite}
+      .pulse{animation:pulse 3s ease-in-out infinite}
+      .in{animation:in .9s ease-out both}
+      .d1{animation-delay:.2s}.d2{animation-delay:.5s}.d3{animation-delay:.8s}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+      @keyframes blink{50%{opacity:0}}
+      @keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+      @keyframes in{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="400" rx="18" fill="url(#bg)"/>
+  <!-- grid -->
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200"/>
+    <path d="M120 0V400M240 0V400M360 0V400M480 0V400M600 0V400M720 0V400M840 0V400M960 0V400M1080 0V400"/>
+  </g>
+  <!-- dots top right -->
+  <g fill="#ffffff" class="pulse">
+    <circle cx="1040" cy="50" r="5"/><circle cx="1060" cy="50" r="5"/><circle cx="1080" cy="50" r="5"/>
+    <circle cx="1100" cy="50" r="5"/><circle cx="1120" cy="50" r="5"/><circle cx="1140" cy="50" r="5"/>
+  </g>
+  <!-- logo -->
+  <circle cx="230" cy="200" r="170" fill="url(#glow)"/>
+  <g class="float">
+    <rect x="130" y="100" width="200" height="200" rx="44" fill="url(#blue)"/>
+    <rect x="130" y="100" width="200" height="200" rx="44" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
+    <text x="230" y="232" text-anchor="middle" class="f" font-size="96" font-weight="800" fill="#ffffff">&lt;/&gt;</text>
+  </g>
+  <!-- arc -->
+  <path d="M560 400a90 90 0 0 1 180 0" fill="none" stroke="url(#blue)" stroke-width="26" opacity="0.9"/>
+  <!-- text -->
+  <text x="1120" y="125" text-anchor="end" class="f in d1" font-size="26" font-style="italic" font-weight="600" fill="#5fd0ff">Cieza · Murcia</text>
+  <text x="1120" y="205" text-anchor="end" class="f in d2" font-size="86" font-weight="800" fill="#ffffff">Iván Yepes</text>
+  <g class="in d3">
+    <text x="851" y="268" text-anchor="end" class="f" font-size="46" font-weight="700" fill="#5fd0ff" textLength="96" lengthAdjust="spacingAndGlyphs">Web</text>
+    <text x="1095" y="268" text-anchor="end" class="f" font-size="46" font-weight="700" fill="#ffffff" textLength="228" lengthAdjust="spacingAndGlyphs">Developer</text>
+    <rect x="1102" y="232" width="5" height="44" fill="#5fd0ff" class="cursor"/>
+    <rect x="755" y="280" width="96" height="5" rx="2" fill="#5fd0ff"/>
+  </g>
+</svg>
